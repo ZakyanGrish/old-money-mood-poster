@@ -4540,7 +4540,8 @@
     "theme": "generic",
     "pass": 1,
     "fb_result_id": "1880683436404785",
-    "yt_result_id": "fQQ-eVBkDDI"
+    "yt_result_id": "fQQ-eVBkDDI",
+    "reach": 111.0
   },
   {
     "id": "sched-20261124T2000-3a82a1",
@@ -4554,7 +4555,8 @@
     "theme": "travel",
     "pass": 2,
     "fb_result_id": "1022652550882838",
-    "yt_result_id": "Ar_RpS0yEkU"
+    "yt_result_id": "Ar_RpS0yEkU",
+    "reach": 115.0
   },
   {
     "id": "sched-20261124T2300-4cd57d",
@@ -4568,7 +4570,8 @@
     "theme": "legacy",
     "pass": 1,
     "fb_result_id": "1178439247966470",
-    "yt_result_id": "7xBbq2D1TMg"
+    "yt_result_id": "7xBbq2D1TMg",
+    "reach": 115.0
   },
   {
     "id": "story-20261125T1100-b0d447",
@@ -4579,7 +4582,8 @@
     "posted_at": "2026-11-26T04:37:12.091211+00:00",
     "result_id": "18102475184096017",
     "source_public_id": "Positano_is_always_a_good_idea_C_3AAjcsp9p",
-    "theme": "generic"
+    "theme": "generic",
+    "reach": 0.0
   },
   {
     "id": "sched-20261125T1200-b0d447",
