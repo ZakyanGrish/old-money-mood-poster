@@ -4597,7 +4597,8 @@
     "theme": "generic",
     "pass": 2,
     "fb_result_id": "3051432531884479",
-    "yt_result_id": "kjahiMrW6Ww"
+    "yt_result_id": "kjahiMrW6Ww",
+    "reach": 130.0
   },
   {
     "id": "sched-20261125T1430-561da0",
@@ -4611,7 +4612,8 @@
     "theme": "legacy",
     "pass": 2,
     "fb_result_id": "1855096662302634",
-    "yt_result_id": "mT2twSm6VaE"
+    "yt_result_id": "mT2twSm6VaE",
+    "reach": 116.0
   },
   {
     "id": "sched-20261125T1700-5821a6",
@@ -4625,7 +4627,8 @@
     "theme": "legacy",
     "pass": 2,
     "fb_result_id": "1459513142960040",
-    "yt_result_id": "8zW-atwo1Zg"
+    "yt_result_id": "8zW-atwo1Zg",
+    "reach": 16.0
   },
   {
     "id": "sched-20261125T2000-7aa64f",
@@ -4639,7 +4642,8 @@
     "theme": "travel",
     "pass": 1,
     "fb_result_id": "973362455569801",
-    "yt_result_id": "DpffGE29dLI"
+    "yt_result_id": "DpffGE29dLI",
+    "reach": 1715.0
   },
   {
     "id": "sched-20261125T2300-5cae5c",
@@ -4653,7 +4657,8 @@
     "theme": "travel",
     "pass": 1,
     "fb_result_id": "1636289267472636",
-    "yt_result_id": "RLIsVWtBiEY"
+    "yt_result_id": "RLIsVWtBiEY",
+    "reach": 127.0
   },
   {
     "id": "story-20261126T1100-3d0b2d",
@@ -4664,7 +4669,8 @@
     "posted_at": "2026-11-27T20:27:35.427839+00:00",
     "result_id": "18102585293089158",
     "source_public_id": "countryside_calmness_\ufe0f_DT2tyIbiHt7",
-    "theme": "generic"
+    "theme": "generic",
+    "reach": 0.0
   },
   {
     "id": "sched-20261126T1200-3d0b2d",
