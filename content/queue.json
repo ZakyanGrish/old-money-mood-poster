@@ -4684,7 +4684,8 @@
     "theme": "generic",
     "pass": 1,
     "fb_result_id": "1163108683317102",
-    "yt_result_id": "OhpkS-W7sZk"
+    "yt_result_id": "OhpkS-W7sZk",
+    "reach": 120.0
   },
   {
     "id": "sched-20261126T1430-07d97c",
@@ -4698,7 +4699,8 @@
     "theme": "generic",
     "pass": 2,
     "fb_result_id": "2012545193476680",
-    "yt_result_id": "rLj3oe7vqAg"
+    "yt_result_id": "rLj3oe7vqAg",
+    "reach": 127.0
   },
   {
     "id": "sched-20261126T1700-bfe717",
@@ -4712,7 +4714,8 @@
     "theme": "style",
     "pass": 2,
     "fb_result_id": "4558456561033907",
-    "yt_result_id": "LPEyWyHDSQk"
+    "yt_result_id": "LPEyWyHDSQk",
+    "reach": 118.0
   },
   {
     "id": "story-20261127T1100-bd7a16",
@@ -4723,7 +4726,8 @@
     "posted_at": "2026-11-28T04:25:16.416914+00:00",
     "result_id": "17992207344118593",
     "source_public_id": "Raised_with_Class_Born_into_Legacy_DFaA-CgMMbk",
-    "theme": "legacy"
+    "theme": "legacy",
+    "reach": 0.0
   },
   {
     "id": "sched-20261127T1200-bd7a16",
@@ -4737,7 +4741,8 @@
     "theme": "legacy",
     "pass": 1,
     "fb_result_id": "1921153109256551",
-    "yt_result_id": "a0hCsz8plHo"
+    "yt_result_id": "a0hCsz8plHo",
+    "reach": 130.0
   },
   {
     "id": "sched-20261127T1430-247eeb",
@@ -4751,7 +4756,8 @@
     "theme": "generic",
     "pass": 1,
     "fb_result_id": "2189236111676173",
-    "yt_result_id": "vQyW5t9mJug"
+    "yt_result_id": "vQyW5t9mJug",
+    "reach": 110.0
   },
   {
     "id": "sched-20261127T1700-67b8f8",
@@ -4765,7 +4771,8 @@
     "theme": "travel",
     "pass": 1,
     "fb_result_id": "1065820766002089",
-    "yt_result_id": "oVSR8GB1F2g"
+    "yt_result_id": "oVSR8GB1F2g",
+    "reach": 123.0
   },
   {
     "id": "sched-20261127T2000-afc655",
@@ -4779,7 +4786,8 @@
     "theme": "style",
     "pass": 2,
     "fb_result_id": "4594984150746277",
-    "yt_result_id": "Oavwvbwuwz4"
+    "yt_result_id": "Oavwvbwuwz4",
+    "reach": 118.0
   },
   {
     "id": "sched-20261127T2300-4e7b74",
@@ -4793,7 +4801,8 @@
     "theme": "travel",
     "pass": 1,
     "fb_result_id": "2122959185005944",
-    "yt_result_id": "Qph-LgHbnz4"
+    "yt_result_id": "Qph-LgHbnz4",
+    "reach": 120.0
   },
   {
     "id": "story-20261128T1100-3a82a1",
