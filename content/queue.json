@@ -4888,7 +4888,8 @@
     "theme": "style",
     "pass": 1,
     "fb_result_id": "1003267479033807",
-    "yt_result_id": "HJiN2qcQvzM"
+    "yt_result_id": "HJiN2qcQvzM",
+    "reach": 114.0
   },
   {
     "id": "story-20261129T1100-3a8ca3",
@@ -4899,7 +4900,8 @@
     "posted_at": "2026-12-01T04:50:59.105948+00:00",
     "result_id": "18123124324765289",
     "source_public_id": "We_re_going_to_Monte-Carlo_DC8w6iuMYFt",
-    "theme": "generic"
+    "theme": "generic",
+    "reach": 0.0
   },
   {
     "id": "sched-20261129T1200-3a8ca3",
@@ -4913,7 +4915,8 @@
     "theme": "generic",
     "pass": 2,
     "fb_result_id": "1818318812618832",
-    "yt_result_id": "kw6y1rtokWQ"
+    "yt_result_id": "kw6y1rtokWQ",
+    "reach": 121.0
   },
   {
     "id": "sched-20261129T1430-da9bf1",
@@ -4927,7 +4930,8 @@
     "theme": "generic",
     "pass": 2,
     "fb_result_id": "1083517181413655",
-    "yt_result_id": "hlYdq7nKBcU"
+    "yt_result_id": "hlYdq7nKBcU",
+    "reach": 111.0
   },
   {
     "id": "sched-20261129T1700-897e02",
@@ -4941,7 +4945,8 @@
     "theme": "legacy",
     "pass": 1,
     "fb_result_id": "1723336286037482",
-    "yt_result_id": "GHcMPsX8_VU"
+    "yt_result_id": "GHcMPsX8_VU",
+    "reach": 130.0
   },
   {
     "id": "sched-20261129T2000-794d53",
