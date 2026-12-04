@@ -1,11 +1,5 @@
 [
  {
-  "t": "2026-09-14T22:56:32.146641+00:00",
-  "action": "idle",
-  "item_id": null,
-  "detail": ""
- },
- {
   "t": "2026-09-15T01:05:12.250853+00:00",
   "action": "posted",
   "item_id": "sched-20260914T2300-fbeb1e",
@@ -2398,5 +2392,11 @@
   "action": "posted",
   "item_id": "sched-20261201T2300-a6acec",
   "detail": "\u2192 IG+FB+YT"
+ },
+ {
+  "t": "2026-12-04T20:03:58.237546+00:00",
+  "action": "posted",
+  "item_id": "story-20261202T1100-6420ec",
+  "detail": "\u2192 IG"
  }
 ]
