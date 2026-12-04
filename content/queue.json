@@ -4960,7 +4960,8 @@
     "theme": "travel",
     "pass": 1,
     "fb_result_id": "1131433349801109",
-    "yt_result_id": "QT0pzYfq_8M"
+    "yt_result_id": "QT0pzYfq_8M",
+    "reach": 119.0
   },
   {
     "id": "story-20261130T1100-4bbe8f",
@@ -4971,7 +4972,8 @@
     "posted_at": "2026-12-02T12:34:25.085632+00:00",
     "result_id": "18141865702634687",
     "source_public_id": "Just_Como_things_DLmJ613sLNf",
-    "theme": "travel"
+    "theme": "travel",
+    "reach": 0.0
   },
   {
     "id": "sched-20261130T1200-4bbe8f",
@@ -4985,7 +4987,8 @@
     "theme": "travel",
     "pass": 2,
     "fb_result_id": "2180636135869668",
-    "yt_result_id": "to_1jwV_HJA"
+    "yt_result_id": "to_1jwV_HJA",
+    "reach": 116.0
   },
   {
     "id": "sched-20261130T2000-7ff0f1",
@@ -4999,7 +5002,8 @@
     "theme": "generic",
     "pass": 1,
     "fb_result_id": "1022285230308599",
-    "yt_result_id": "Vy_SWP-hTQY"
+    "yt_result_id": "Vy_SWP-hTQY",
+    "reach": 121.0
   },
   {
     "id": "sched-20261130T2300-da428e",
@@ -5013,7 +5017,8 @@
     "theme": "travel",
     "pass": 2,
     "fb_result_id": "2631630787338726",
-    "yt_result_id": "lwZAsG6RfFA"
+    "yt_result_id": "lwZAsG6RfFA",
+    "reach": 113.0
   },
   {
     "id": "story-20261201T1100-f28660",
