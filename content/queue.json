@@ -5029,7 +5029,8 @@
     "posted_at": "2026-12-03T14:07:20.503725+00:00",
     "result_id": "18139112347750706",
     "source_public_id": "Living_the_Old_Money_dream_DKEeiUvsMlG",
-    "theme": "legacy"
+    "theme": "legacy",
+    "reach": 0.0
   },
   {
     "id": "sched-20261201T1200-f28660",
@@ -5043,7 +5044,8 @@
     "theme": "legacy",
     "pass": 2,
     "fb_result_id": "1684927579700517",
-    "yt_result_id": "GYjMoMRzNfI"
+    "yt_result_id": "GYjMoMRzNfI",
+    "reach": 141.0
   },
   {
     "id": "sched-20261201T1430-3d0b2d",
@@ -5057,7 +5059,8 @@
     "theme": "generic",
     "pass": 2,
     "fb_result_id": "2444674046338046",
-    "yt_result_id": "f-7vLrUQJ3s"
+    "yt_result_id": "f-7vLrUQJ3s",
+    "reach": 121.0
   },
   {
     "id": "sched-20261201T1700-304bce",
@@ -5071,7 +5074,8 @@
     "theme": "travel",
     "pass": 1,
     "fb_result_id": "1626430199502261",
-    "yt_result_id": "8ufB6HONIus"
+    "yt_result_id": "8ufB6HONIus",
+    "reach": 112.0
   },
   {
     "id": "sched-20261201T2000-892ea1",
