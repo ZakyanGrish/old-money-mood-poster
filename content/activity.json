@@ -1,11 +1,5 @@
 [
  {
-  "t": "2026-09-17T00:58:28.878211+00:00",
-  "action": "failed",
-  "item_id": "sched-20260916T2300-561da0",
-  "detail": "Container 17902216119570028 failed: Error: Media upload has failed with error code 2207076"
- },
- {
   "t": "2026-09-17T15:52:17.164095+00:00",
   "action": "posted",
   "item_id": "sched-20260916T2300-561da0",
@@ -2397,6 +2391,12 @@
   "t": "2026-12-06T19:39:32.918342+00:00",
   "action": "posted",
   "item_id": "sched-20261204T1200-2d235c",
+  "detail": "\u2192 IG+FB+YT"
+ },
+ {
+  "t": "2026-12-06T21:59:50.343936+00:00",
+  "action": "posted",
+  "item_id": "sched-20261204T1430-a7f731",
   "detail": "\u2192 IG+FB+YT"
  }
 ]
