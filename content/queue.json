@@ -5089,7 +5089,8 @@
     "theme": "travel",
     "pass": 1,
     "fb_result_id": "1905235447134073",
-    "yt_result_id": "RwUb-J0zFxw"
+    "yt_result_id": "RwUb-J0zFxw",
+    "reach": 111.0
   },
   {
     "id": "sched-20261201T2300-a6acec",
@@ -5103,7 +5104,8 @@
     "theme": "generic",
     "pass": 1,
     "fb_result_id": "1850345156249237",
-    "yt_result_id": "Yqqng--_xMM"
+    "yt_result_id": "Yqqng--_xMM",
+    "reach": 111.0
   },
   {
     "id": "story-20261202T1100-6420ec",
@@ -5114,7 +5116,8 @@
     "posted_at": "2026-12-04T20:03:58.237546+00:00",
     "result_id": "18205558792384554",
     "source_public_id": "Winter_vacations_with_a_touch_of_classic_charm._\ufe0f_C1ulWDhhLHV",
-    "theme": "travel"
+    "theme": "travel",
+    "reach": 0.0
   },
   {
     "id": "sched-20261202T1200-6420ec",
