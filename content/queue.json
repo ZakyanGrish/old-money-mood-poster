@@ -5245,7 +5245,8 @@
     "posted_at": "2026-12-06T03:37:56.424682+00:00",
     "result_id": "18444067144176346",
     "source_public_id": "What_is_the_best_Old_Money_winter_destination_\ufe0f_DA5ux6Js67C",
-    "theme": "travel"
+    "theme": "travel",
+    "reach": 0.0
   },
   {
     "id": "sched-20261204T1200-2d235c",
@@ -5259,7 +5260,8 @@
     "theme": "travel",
     "pass": 2,
     "fb_result_id": "2442655986266666",
-    "yt_result_id": "VQz3rR6TVuM"
+    "yt_result_id": "VQz3rR6TVuM",
+    "reach": 131.0
   },
   {
     "id": "sched-20261204T1430-a7f731",
@@ -5273,7 +5275,8 @@
     "theme": "travel",
     "pass": 2,
     "fb_result_id": "1892864408399282",
-    "yt_result_id": "-Zy3W5VIZeI"
+    "yt_result_id": "-Zy3W5VIZeI",
+    "reach": 114.0
   },
   {
     "id": "sched-20261204T2300-69d480",
@@ -5287,7 +5290,8 @@
     "theme": "legacy",
     "pass": 1,
     "fb_result_id": "1217266447366317",
-    "yt_result_id": "u4SpDN-eYp0"
+    "yt_result_id": "u4SpDN-eYp0",
+    "reach": 137.0
   },
   {
     "id": "story-20261205T1100-8b32d0",
