@@ -5302,7 +5302,8 @@
     "posted_at": "2026-12-07T01:44:32.064931+00:00",
     "result_id": "18608608777066179",
     "source_public_id": "Winter_season_incoming_\ufe0f_\ufe0f_DDCKwA-sUsZ",
-    "theme": "travel"
+    "theme": "travel",
+    "reach": 0.0
   },
   {
     "id": "sched-20261205T1200-8b32d0",
@@ -5316,7 +5317,8 @@
     "theme": "travel",
     "pass": 2,
     "fb_result_id": "1394929262544983",
-    "yt_result_id": "20q7-78VJJo"
+    "yt_result_id": "20q7-78VJJo",
+    "reach": 108.0
   },
   {
     "id": "sched-20261205T1430-b75495",
@@ -5330,7 +5332,8 @@
     "theme": "generic",
     "pass": 1,
     "fb_result_id": "2699645993783073",
-    "yt_result_id": "RQaNBhADodA"
+    "yt_result_id": "RQaNBhADodA",
+    "reach": 176.0
   },
   {
     "id": "sched-20261205T2000-b0bc22",
@@ -5344,7 +5347,8 @@
     "theme": "travel",
     "pass": 2,
     "fb_result_id": "1424129500792398",
-    "yt_result_id": "8p9j5XvGHWs"
+    "yt_result_id": "8p9j5XvGHWs",
+    "reach": 116.0
   },
   {
     "id": "sched-20261205T2300-c69b7c",
