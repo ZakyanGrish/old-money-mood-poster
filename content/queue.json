@@ -5362,7 +5362,8 @@
     "theme": "generic",
     "pass": 1,
     "fb_result_id": "29967262366262645",
-    "yt_result_id": "6joYUGmhedU"
+    "yt_result_id": "6joYUGmhedU",
+    "reach": 115.0
   },
   {
     "id": "story-20261206T1100-57b1d0",
@@ -5373,7 +5374,8 @@
     "posted_at": "2026-12-08T06:38:58.485240+00:00",
     "result_id": "17919371208555314",
     "source_public_id": "St._Moritz_always_DUIJU_KCBs_",
-    "theme": "travel"
+    "theme": "travel",
+    "reach": 0.0
   },
   {
     "id": "sched-20261206T1200-57b1d0",
@@ -5387,7 +5389,8 @@
     "theme": "travel",
     "pass": 1,
     "fb_result_id": "1920825072432140",
-    "yt_result_id": "ETepFxyjsYk"
+    "yt_result_id": "ETepFxyjsYk",
+    "reach": 128.0
   },
   {
     "id": "sched-20261206T1430-67b8f8",
@@ -5401,7 +5404,8 @@
     "theme": "travel",
     "pass": 2,
     "fb_result_id": "2184342875537325",
-    "yt_result_id": "MR_HEfKwAWI"
+    "yt_result_id": "MR_HEfKwAWI",
+    "reach": 115.0
   },
   {
     "id": "sched-20261206T1700-4b60bb",
@@ -5415,7 +5419,8 @@
     "theme": "generic",
     "pass": 1,
     "fb_result_id": "2579175895938530",
-    "yt_result_id": "dSx0tBJhq4M"
+    "yt_result_id": "dSx0tBJhq4M",
+    "reach": 111.0
   },
   {
     "id": "sched-20261206T2000-b95805",
@@ -5429,7 +5434,8 @@
     "theme": "generic",
     "pass": 2,
     "fb_result_id": "30308009628782488",
-    "yt_result_id": "QGmZ9VaXC9o"
+    "yt_result_id": "QGmZ9VaXC9o",
+    "reach": 120.0
   },
   {
     "id": "sched-20261206T2300-794d53",
@@ -5443,7 +5449,8 @@
     "theme": "travel",
     "pass": 2,
     "fb_result_id": "2271456273769314",
-    "yt_result_id": "TRA1RQmI7_U"
+    "yt_result_id": "TRA1RQmI7_U",
+    "reach": 119.0
   },
   {
     "id": "story-20261207T1100-da428e",
