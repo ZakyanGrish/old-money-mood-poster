@@ -1,11 +1,5 @@
 [
  {
-  "t": "2026-09-20T22:11:24.513333+00:00",
-  "action": "posted",
-  "item_id": "sched-20260920T1430-201e5c",
-  "detail": "\u2192 IG+FB+YT"
- },
- {
   "t": "2026-09-21T00:41:12.440659+00:00",
   "action": "posted",
   "item_id": "sched-20260920T1700-575416",
@@ -2398,5 +2392,11 @@
   "action": "posted",
   "item_id": "story-20261208T1100-6af68c",
   "detail": "\u2192 IG"
+ },
+ {
+  "t": "2026-12-11T04:58:39.804599+00:00",
+  "action": "posted",
+  "item_id": "sched-20261208T1200-6af68c",
+  "detail": "\u2192 IG+FB+YT"
  }
 ]
