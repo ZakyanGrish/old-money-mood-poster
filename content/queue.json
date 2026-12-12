@@ -5461,7 +5461,8 @@
     "posted_at": "2026-12-09T07:23:30.791240+00:00",
     "result_id": "18656417563014641",
     "source_public_id": "What_is_the_best_Old_Money_place_in_winter_\ufe0f_DEKqHuBsn-j",
-    "theme": "travel"
+    "theme": "travel",
+    "reach": 0.0
   },
   {
     "id": "sched-20261207T1200-da428e",
@@ -5475,7 +5476,8 @@
     "theme": "travel",
     "pass": 3,
     "fb_result_id": "2403041257164213",
-    "yt_result_id": "yAaygjsoNtI"
+    "yt_result_id": "yAaygjsoNtI",
+    "reach": 112.0
   },
   {
     "id": "sched-20261207T1430-3a82a1",
@@ -5489,7 +5491,8 @@
     "theme": "travel",
     "pass": 4,
     "fb_result_id": "905191862650796",
-    "yt_result_id": "ls7nl1Ivvf0"
+    "yt_result_id": "ls7nl1Ivvf0",
+    "reach": 112.0
   },
   {
     "id": "sched-20261207T1700-f28660",
