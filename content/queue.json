@@ -5506,7 +5506,8 @@
     "theme": "legacy",
     "pass": 3,
     "fb_result_id": "2418466665226498",
-    "yt_result_id": "JxBxoD3aLeY"
+    "yt_result_id": "JxBxoD3aLeY",
+    "reach": 120.0
   },
   {
     "id": "sched-20261207T2300-5cae5c",
@@ -5520,7 +5521,8 @@
     "theme": "travel",
     "pass": 2,
     "fb_result_id": "41880976071493054",
-    "yt_result_id": "PwAuWjjUBTE"
+    "yt_result_id": "PwAuWjjUBTE",
+    "reach": 111.0
   },
   {
     "id": "story-20261208T1100-6af68c",
@@ -5531,7 +5533,8 @@
     "posted_at": "2026-12-10T10:58:31.970328+00:00",
     "result_id": "17974437743960962",
     "source_public_id": "Which_essentials_are_missing_\ufe0f_C_c1LgTsvjg",
-    "theme": "generic"
+    "theme": "generic",
+    "reach": 0.0
   },
   {
     "id": "sched-20261208T1200-6af68c",
@@ -5545,7 +5548,8 @@
     "theme": "generic",
     "pass": 1,
     "fb_result_id": "1470729524552807",
-    "yt_result_id": "PoJs3CVROcQ"
+    "yt_result_id": "PoJs3CVROcQ",
+    "reach": 112.0
   },
   {
     "id": "sched-20261208T1430-e193bf",
