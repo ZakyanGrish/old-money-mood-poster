@@ -5563,7 +5563,8 @@
     "theme": "travel",
     "pass": 1,
     "fb_result_id": "1662398218155325",
-    "yt_result_id": "REz8dPDqSh8"
+    "yt_result_id": "REz8dPDqSh8",
+    "reach": 116.0
   },
   {
     "id": "sched-20261208T1700-88c903",
@@ -5577,7 +5578,8 @@
     "theme": "travel",
     "pass": 1,
     "fb_result_id": "998848646247790",
-    "yt_result_id": "yfEUZc1jWyE"
+    "yt_result_id": "yfEUZc1jWyE",
+    "reach": 123.0
   },
   {
     "id": "sched-20261208T2300-a949df",
@@ -5591,7 +5593,8 @@
     "theme": "travel",
     "pass": 1,
     "fb_result_id": "29371296212528652",
-    "yt_result_id": "FW0q9lb1JeI"
+    "yt_result_id": "FW0q9lb1JeI",
+    "reach": 124.0
   },
   {
     "id": "story-20261209T1100-871ac6",
@@ -5602,7 +5605,8 @@
     "posted_at": "2026-12-11T11:51:56.078171+00:00",
     "result_id": "18221023387359200",
     "source_public_id": "English_Countryside-_Where_Old_Money_Meets_Autumn_Elegance_DAs_4HeM2Fq",
-    "theme": "legacy"
+    "theme": "legacy",
+    "reach": 0.0
   },
   {
     "id": "sched-20261209T1200-871ac6",
