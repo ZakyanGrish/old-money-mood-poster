@@ -5762,13 +5762,15 @@
     "media_url": "https://res.cloudinary.com/o3dzubij/video/upload/v1788868591/Winter_season_incoming_%EF%B8%8F_%EF%B8%8F_DDCKwA-sUsZ.mp4",
     "caption": "Winter season incoming\n\nSave this for later.\n\n#oldmoney #oldmoneyaesthetic #quietluxury #travelinstyle #cotedazur",
     "not_before": "2026-12-11T12:00:00+00:00",
-    "posted_at": null,
-    "result_id": null,
+    "posted_at": "2026-12-14T06:56:55.570724+00:00",
+    "result_id": "17904528240390723",
     "source_public_id": "Winter_season_incoming_\ufe0f_\ufe0f_DDCKwA-sUsZ",
     "theme": "travel",
     "pass": 3,
     "fail_count": 1,
-    "last_error": "Graph API error 500 on POST 17841477100835322/media: An unknown error has occurred. (type=OAuthException, code=1, subcode=None)"
+    "last_error": "Graph API error 500 on POST 17841477100835322/media: An unknown error has occurred. (type=OAuthException, code=1, subcode=None)",
+    "fb_result_id": "1401678345209748",
+    "yt_result_id": "FGN_ennR86Q"
   },
   {
     "id": "sched-20261211T1430-523ec3",
