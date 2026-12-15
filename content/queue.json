@@ -5620,7 +5620,8 @@
     "theme": "legacy",
     "pass": 2,
     "fb_result_id": "1469304531974644",
-    "yt_result_id": "f6NKwzKr48s"
+    "yt_result_id": "f6NKwzKr48s",
+    "reach": 125.0
   },
   {
     "id": "sched-20261209T1430-da9bf1",
@@ -5634,7 +5635,8 @@
     "theme": "generic",
     "pass": 3,
     "fb_result_id": "1851274602685285",
-    "yt_result_id": "ZnKtAJhOu68"
+    "yt_result_id": "ZnKtAJhOu68",
+    "reach": 120.0
   },
   {
     "id": "sched-20261209T1700-304bce",
@@ -5648,7 +5650,8 @@
     "theme": "travel",
     "pass": 2,
     "fb_result_id": "1144023415097817",
-    "yt_result_id": "S1dSYktMSoM"
+    "yt_result_id": "S1dSYktMSoM",
+    "reach": 121.0
   },
   {
     "id": "sched-20261209T2000-222dff",
@@ -5662,7 +5665,8 @@
     "theme": "travel",
     "pass": 3,
     "fb_result_id": "1816804796276522",
-    "yt_result_id": "OquBGFqFieg"
+    "yt_result_id": "OquBGFqFieg",
+    "reach": 125.0
   },
   {
     "id": "sched-20261209T2300-ed1f67",
@@ -5676,7 +5680,8 @@
     "theme": "generic",
     "pass": 1,
     "fb_result_id": "1778254136578492",
-    "yt_result_id": "4PL90Jk0QXw"
+    "yt_result_id": "4PL90Jk0QXw",
+    "reach": 123.0
   },
   {
     "id": "story-20261210T1100-d51caf",
@@ -5687,7 +5692,8 @@
     "posted_at": "2026-12-13T03:31:24.836370+00:00",
     "result_id": "17916947679482100",
     "source_public_id": "Winter_weekends_in_St._Moritz_\ufe0f_\ufe0f_C4NteGysl8T",
-    "theme": "travel"
+    "theme": "travel",
+    "reach": 0.0
   },
   {
     "id": "sched-20261210T1200-d51caf",
@@ -5701,7 +5707,8 @@
     "theme": "travel",
     "pass": 2,
     "fb_result_id": "2257674465173973",
-    "yt_result_id": "9UExkLA0vGo"
+    "yt_result_id": "9UExkLA0vGo",
+    "reach": 121.0
   },
   {
     "id": "sched-20261210T1700-6db1e7",
@@ -5715,7 +5722,8 @@
     "theme": "generic",
     "pass": 1,
     "fb_result_id": "4572240406321123",
-    "yt_result_id": "PwA7tBqcQQA"
+    "yt_result_id": "PwA7tBqcQQA",
+    "reach": 124.0
   },
   {
     "id": "sched-20261210T2000-69d480",
@@ -5729,7 +5737,8 @@
     "theme": "legacy",
     "pass": 2,
     "fb_result_id": "1420733196558025",
-    "yt_result_id": "41d3YXzZAFA"
+    "yt_result_id": "41d3YXzZAFA",
+    "reach": 11.0
   },
   {
     "id": "sched-20261210T2300-a7f731",
@@ -5743,7 +5752,8 @@
     "theme": "travel",
     "pass": 3,
     "fb_result_id": "2075134680017451",
-    "yt_result_id": "P1gzJioo7O4"
+    "yt_result_id": "P1gzJioo7O4",
+    "reach": 118.0
   },
   {
     "id": "story-20261211T1100-8b32d0",
