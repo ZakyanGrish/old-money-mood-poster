@@ -5781,7 +5781,8 @@
     "fail_count": 1,
     "last_error": "Graph API error 500 on POST 17841477100835322/media: An unknown error has occurred. (type=OAuthException, code=1, subcode=None)",
     "fb_result_id": "1401678345209748",
-    "yt_result_id": "FGN_ennR86Q"
+    "yt_result_id": "FGN_ennR86Q",
+    "reach": 51.0
   },
   {
     "id": "sched-20261211T1430-523ec3",
@@ -5795,7 +5796,8 @@
     "theme": "generic",
     "pass": 2,
     "fb_result_id": "1669213198021894",
-    "yt_result_id": "zUMI3CzRyss"
+    "yt_result_id": "zUMI3CzRyss",
+    "reach": 106.0
   },
   {
     "id": "sched-20261211T2000-6420ec",
@@ -5809,7 +5811,8 @@
     "theme": "travel",
     "pass": 3,
     "fb_result_id": "1770431068392101",
-    "yt_result_id": "nvyoODf9Wy4"
+    "yt_result_id": "nvyoODf9Wy4",
+    "reach": 109.0
   },
   {
     "id": "sched-20261211T2300-57b1d0",
