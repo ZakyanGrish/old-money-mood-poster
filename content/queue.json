@@ -5826,7 +5826,8 @@
     "theme": "travel",
     "pass": 2,
     "fb_result_id": "2255496962013949",
-    "yt_result_id": "u1bAkJ6mNgQ"
+    "yt_result_id": "u1bAkJ6mNgQ",
+    "reach": 126.0
   },
   {
     "id": "story-20261212T1100-67b8f8",
@@ -5837,7 +5838,8 @@
     "posted_at": "2026-12-15T11:35:10.629798+00:00",
     "result_id": "17871061590680441",
     "source_public_id": "I_never_see_you_in_the_club_-_Ok_I_never_see_you_in_Courchevel_DTX98RjiEKR",
-    "theme": "travel"
+    "theme": "travel",
+    "reach": 0.0
   },
   {
     "id": "sched-20261212T1200-67b8f8",
@@ -5851,7 +5853,8 @@
     "theme": "travel",
     "pass": 3,
     "fb_result_id": "41066225446324092",
-    "yt_result_id": "HgCRui5M3Rs"
+    "yt_result_id": "HgCRui5M3Rs",
+    "reach": 121.0
   },
   {
     "id": "sched-20261212T1430-794d53",
@@ -5865,7 +5868,8 @@
     "theme": "travel",
     "pass": 3,
     "fb_result_id": "2191507814812844",
-    "yt_result_id": "_eEiICd0EJo"
+    "yt_result_id": "_eEiICd0EJo",
+    "reach": 112.0
   },
   {
     "id": "sched-20261212T2000-da428e",
@@ -5879,7 +5883,8 @@
     "theme": "travel",
     "pass": 4,
     "fb_result_id": "2451633235600263",
-    "yt_result_id": "T5zHgyr36N0"
+    "yt_result_id": "T5zHgyr36N0",
+    "reach": 125.0
   },
   {
     "id": "story-20261213T1100-5cae5c",
