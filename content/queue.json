@@ -5970,7 +5970,8 @@
     "theme": "legacy",
     "pass": 1,
     "fb_result_id": "1844713726813465",
-    "yt_result_id": "aewRFSJ-iAE"
+    "yt_result_id": "aewRFSJ-iAE",
+    "reach": 122.0
   },
   {
     "id": "story-20261214T1100-88c903",
@@ -5981,7 +5982,8 @@
     "posted_at": "2026-12-16T22:15:58.444186+00:00",
     "result_id": "18239131726323514",
     "source_public_id": "Apre\u0300s-ski_but_make_it_timeless._DEjsEgss50s",
-    "theme": "travel"
+    "theme": "travel",
+    "reach": 0.0
   },
   {
     "id": "sched-20261214T1700-88c903",
@@ -5995,7 +5997,8 @@
     "theme": "travel",
     "pass": 2,
     "fb_result_id": "1194145959806516",
-    "yt_result_id": "v0ygJiOLlMI"
+    "yt_result_id": "v0ygJiOLlMI",
+    "reach": 118.0
   },
   {
     "id": "sched-20261214T2000-3a82a1",
@@ -6009,7 +6012,8 @@
     "theme": "travel",
     "pass": 5,
     "fb_result_id": "2505368776657534",
-    "yt_result_id": "pOcU2xy-Img"
+    "yt_result_id": "pOcU2xy-Img",
+    "reach": 135.0
   },
   {
     "id": "sched-20261214T2300-892ea1",
@@ -6023,7 +6027,8 @@
     "theme": "travel",
     "pass": 2,
     "fb_result_id": "1284355874517020",
-    "yt_result_id": "SnGQZ8Ai29w"
+    "yt_result_id": "SnGQZ8Ai29w",
+    "reach": 122.0
   },
   {
     "id": "story-20261215T1100-4d513f",
