@@ -6039,7 +6039,8 @@
     "posted_at": "2026-12-17T17:26:05.967213+00:00",
     "result_id": "18193012279410849",
     "source_public_id": "Building_a_future_they_ll_call_a_legacy_\ufe0f_DOfhEhCiK7V",
-    "theme": "legacy"
+    "theme": "legacy",
+    "reach": 0.0
   },
   {
     "id": "sched-20261215T1200-4d513f",
@@ -6053,7 +6054,8 @@
     "theme": "legacy",
     "pass": 2,
     "fb_result_id": "1465492201915105",
-    "yt_result_id": "Yven5EtGmXM"
+    "yt_result_id": "Yven5EtGmXM",
+    "reach": 121.0
   },
   {
     "id": "sched-20261215T1700-304bce",
@@ -6067,7 +6069,8 @@
     "theme": "travel",
     "pass": 3,
     "fb_result_id": "1112425105136797",
-    "yt_result_id": "SUPr9RHdjMI"
+    "yt_result_id": "SUPr9RHdjMI",
+    "reach": 128.0
   },
   {
     "id": "sched-20261215T2000-a949df",
@@ -6081,7 +6084,8 @@
     "theme": "travel",
     "pass": 2,
     "fb_result_id": "1983066219326844",
-    "yt_result_id": "LHC4y7sfdOE"
+    "yt_result_id": "LHC4y7sfdOE",
+    "reach": 115.0
   },
   {
     "id": "sched-20261215T2300-bb68b1",
@@ -6095,7 +6099,8 @@
     "theme": "legacy",
     "pass": 1,
     "fb_result_id": "1174089298342310",
-    "yt_result_id": "1l-sL-Wijdk"
+    "yt_result_id": "1l-sL-Wijdk",
+    "reach": 115.0
   },
   {
     "id": "story-20261216T1100-260faa",
@@ -6106,7 +6111,8 @@
     "posted_at": "2026-12-18T17:04:53.732920+00:00",
     "result_id": "18157439554474823",
     "source_public_id": "A_love_like_no_other_DFrwElXMP_k",
-    "theme": "romance"
+    "theme": "romance",
+    "reach": 0.0
   },
   {
     "id": "sched-20261216T1200-260faa",
