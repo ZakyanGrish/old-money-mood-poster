@@ -6126,7 +6126,8 @@
     "theme": "romance",
     "pass": 1,
     "fb_result_id": "29458885070446022",
-    "yt_result_id": "FxaDTSDiCw0"
+    "yt_result_id": "FxaDTSDiCw0",
+    "reach": 127.0
   },
   {
     "id": "sched-20261216T1430-486cba",
@@ -6140,7 +6141,8 @@
     "theme": "generic",
     "pass": 1,
     "fb_result_id": "1303534945321404",
-    "yt_result_id": "pewFxjAXoD4"
+    "yt_result_id": "pewFxjAXoD4",
+    "reach": 121.0
   },
   {
     "id": "sched-20261216T1700-c959a6",
@@ -6154,7 +6156,8 @@
     "theme": "legacy",
     "pass": 1,
     "fb_result_id": "1527596932764712",
-    "yt_result_id": "w6R0FBV82k8"
+    "yt_result_id": "w6R0FBV82k8",
+    "reach": 112.0
   },
   {
     "id": "sched-20261216T2000-b0bc22",
@@ -6168,7 +6171,8 @@
     "theme": "travel",
     "pass": 3,
     "fb_result_id": "1840506353887649",
-    "yt_result_id": "NH4Si5HlGaQ"
+    "yt_result_id": "NH4Si5HlGaQ",
+    "reach": 107.0
   },
   {
     "id": "sched-20261216T2300-b64ca2",
@@ -6182,7 +6186,8 @@
     "theme": "legacy",
     "pass": 1,
     "fb_result_id": "1944598186507451",
-    "yt_result_id": "plNEhjQU9Uc"
+    "yt_result_id": "plNEhjQU9Uc",
+    "reach": 114.0
   },
   {
     "id": "story-20261217T1100-e5b292",
@@ -6193,7 +6198,8 @@
     "posted_at": "2026-12-19T18:39:53.743166+00:00",
     "result_id": "17960200032037732",
     "source_public_id": "Our_kind_of_winter_DRPVUdViDdY",
-    "theme": "travel"
+    "theme": "travel",
+    "reach": 0.0
   },
   {
     "id": "sched-20261217T1200-e5b292",
@@ -6207,7 +6213,8 @@
     "theme": "travel",
     "pass": 3,
     "fb_result_id": "1498278198399637",
-    "yt_result_id": "0Jw5Z1q3tIg"
+    "yt_result_id": "0Jw5Z1q3tIg",
+    "reach": 117.0
   },
   {
     "id": "sched-20261217T1700-4aa30b",
