@@ -6228,7 +6228,8 @@
     "theme": "travel",
     "pass": 3,
     "fb_result_id": "1681109726724993",
-    "yt_result_id": "qjojQzSLRJE"
+    "yt_result_id": "qjojQzSLRJE",
+    "reach": 118.0
   },
   {
     "id": "sched-20261217T2000-824bf1",
@@ -6242,7 +6243,8 @@
     "theme": "legacy",
     "pass": 1,
     "fb_result_id": "1185219447425570",
-    "yt_result_id": "61rjQjh7Ybs"
+    "yt_result_id": "61rjQjh7Ybs",
+    "reach": 122.0
   },
   {
     "id": "sched-20261217T2300-d51caf",
@@ -6256,7 +6258,8 @@
     "theme": "travel",
     "pass": 3,
     "fb_result_id": "1778932243747335",
-    "yt_result_id": "uKH1f-FlL0U"
+    "yt_result_id": "uKH1f-FlL0U",
+    "reach": 230.0
   },
   {
     "id": "story-20261218T1100-818ca9",
@@ -6267,7 +6270,8 @@
     "posted_at": "2026-12-20T18:42:04.998708+00:00",
     "result_id": "18129173978318534",
     "source_public_id": "Lake_Como_is_calling_order_to_enter_DJyOixZM_tJ",
-    "theme": "travel"
+    "theme": "travel",
+    "reach": 0.0
   },
   {
     "id": "sched-20261218T1200-818ca9",
