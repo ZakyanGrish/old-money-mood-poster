@@ -6417,7 +6417,8 @@
     "theme": "generic",
     "pass": 3,
     "fb_result_id": "1883783549603409",
-    "yt_result_id": "Q0an_3hpC7U"
+    "yt_result_id": "Q0an_3hpC7U",
+    "reach": 113.0
   },
   {
     "id": "story-20261220T1100-794d53",
@@ -6428,7 +6429,8 @@
     "posted_at": "2026-12-22T21:49:34.966480+00:00",
     "result_id": "18134758586492565",
     "source_public_id": "Is_your_wardrobe_winter-proof_already_\ufe0f_C_8GKaosZZU",
-    "theme": "travel"
+    "theme": "travel",
+    "reach": 0.0
   },
   {
     "id": "sched-20261220T1200-794d53",
@@ -6442,7 +6444,8 @@
     "theme": "travel",
     "pass": 4,
     "fb_result_id": "1826386861980357",
-    "yt_result_id": "yZzfzI7EbUk"
+    "yt_result_id": "yZzfzI7EbUk",
+    "reach": 116.0
   },
   {
     "id": "sched-20261220T1700-da428e",
@@ -6456,7 +6459,8 @@
     "theme": "travel",
     "pass": 5,
     "fb_result_id": "2134712023887150",
-    "yt_result_id": "IQDUhbaII-o"
+    "yt_result_id": "IQDUhbaII-o",
+    "reach": 121.0
   },
   {
     "id": "sched-20261220T2000-5cae5c",
@@ -6470,7 +6474,8 @@
     "theme": "travel",
     "pass": 4,
     "fb_result_id": "4854189504812203",
-    "yt_result_id": "bjkaLC0cJ6E"
+    "yt_result_id": "bjkaLC0cJ6E",
+    "reach": 114.0
   },
   {
     "id": "sched-20261220T2300-e193bf",
