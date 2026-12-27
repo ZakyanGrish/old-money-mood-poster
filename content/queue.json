@@ -6546,7 +6546,8 @@
     "theme": "travel",
     "pass": 3,
     "fb_result_id": "1388218516662078",
-    "yt_result_id": "56Fe61bnLqY"
+    "yt_result_id": "56Fe61bnLqY",
+    "reach": 118.0
   },
   {
     "id": "sched-20261221T2000-8b32d0",
@@ -6560,7 +6561,8 @@
     "theme": "travel",
     "pass": 4,
     "fb_result_id": "1705117984412464",
-    "yt_result_id": "Q07cORZpEqk"
+    "yt_result_id": "Q07cORZpEqk",
+    "reach": 110.0
   },
   {
     "id": "sched-20261221T2300-a949df",
@@ -6574,7 +6576,8 @@
     "theme": "travel",
     "pass": 3,
     "fb_result_id": "1710955720381827",
-    "yt_result_id": "1xq11pxgQAs"
+    "yt_result_id": "1xq11pxgQAs",
+    "reach": 109.0
   },
   {
     "id": "story-20261222T1100-7aa64f",
@@ -6585,7 +6588,8 @@
     "posted_at": "2026-12-24T23:53:49.896121+00:00",
     "result_id": "18126213166982716",
     "source_public_id": "What_are_your_plans_for_this_winter_\ufe0f_DB_F22CMxvN",
-    "theme": "travel"
+    "theme": "travel",
+    "reach": 0.0
   },
   {
     "id": "sched-20261222T1200-7aa64f",
@@ -6599,7 +6603,8 @@
     "theme": "travel",
     "pass": 2,
     "fb_result_id": "1199584003034471",
-    "yt_result_id": "izZIi8QN0Rk"
+    "yt_result_id": "izZIi8QN0Rk",
+    "reach": 114.0
   },
   {
     "id": "sched-20261222T1700-d51caf",
@@ -6613,7 +6618,8 @@
     "theme": "travel",
     "pass": 4,
     "fb_result_id": "2276102049616911",
-    "yt_result_id": "YTswHEnxCZ4"
+    "yt_result_id": "YTswHEnxCZ4",
+    "reach": 121.0
   },
   {
     "id": "sched-20261222T2000-a7f731",
