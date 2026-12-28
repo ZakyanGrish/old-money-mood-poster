@@ -6633,7 +6633,8 @@
     "theme": "travel",
     "pass": 5,
     "fb_result_id": "991904574002439",
-    "yt_result_id": "mbZp21gWZ2Y"
+    "yt_result_id": "mbZp21gWZ2Y",
+    "reach": 108.0
   },
   {
     "id": "sched-20261222T2300-57b1d0",
@@ -6647,7 +6648,8 @@
     "theme": "travel",
     "pass": 4,
     "fb_result_id": "2242447513005661",
-    "yt_result_id": "fcRiU6i8jV0"
+    "yt_result_id": "fcRiU6i8jV0",
+    "reach": 120.0
   },
   {
     "id": "story-20261223T1100-f6e9e6",
@@ -6658,7 +6660,8 @@
     "posted_at": "2026-12-25T23:41:24.575218+00:00",
     "result_id": "17944773084408132",
     "source_public_id": "What_is_your_favorite_destination_C68dWSAM2nd",
-    "theme": "travel"
+    "theme": "travel",
+    "reach": 0.0
   },
   {
     "id": "sched-20261223T1200-f6e9e6",
@@ -6672,7 +6675,8 @@
     "theme": "travel",
     "pass": 3,
     "fb_result_id": "1895408708280142",
-    "yt_result_id": "8BlihgMPd18"
+    "yt_result_id": "8BlihgMPd18",
+    "reach": 116.0
   },
   {
     "id": "sched-20261223T1430-ee278f",
@@ -6686,7 +6690,8 @@
     "theme": "style",
     "pass": 2,
     "fb_result_id": "1844678769914200",
-    "yt_result_id": "hKwmmurWenE"
+    "yt_result_id": "hKwmmurWenE",
+    "reach": 113.0
   },
   {
     "id": "sched-20261223T1700-c61b26",
@@ -6700,7 +6705,8 @@
     "theme": "generic",
     "pass": 1,
     "fb_result_id": "2292451051314946",
-    "yt_result_id": "UBT4kCppJVs"
+    "yt_result_id": "UBT4kCppJVs",
+    "reach": 119.0
   },
   {
     "id": "sched-20261223T2300-67b8f8",
@@ -6714,7 +6720,8 @@
     "theme": "travel",
     "pass": 5,
     "fb_result_id": "2403910953730575",
-    "yt_result_id": "VKmiF9oJnjs"
+    "yt_result_id": "VKmiF9oJnjs",
+    "reach": 127.0
   },
   {
     "id": "story-20261224T1100-794d53",
