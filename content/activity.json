@@ -1,11 +1,5 @@
 [
  {
-  "t": "2026-10-10T20:30:21.394088+00:00",
-  "action": "failed",
-  "item_id": "story-20261010T1100-4aa30b",
-  "detail": "Graph API error 500 on POST 17841477100835322/media_publish: An unexpected error has occurred. Please retry your request later. (type=OAuthException, code=2, subcode=None)"
- },
- {
   "t": "2026-10-10T23:13:46.731978+00:00",
   "action": "posted",
   "item_id": "story-20261010T1100-4aa30b",
@@ -2398,5 +2392,11 @@
   "action": "posted",
   "item_id": "sched-20261226T2300-d51caf",
   "detail": "\u2192 IG+FB+YT"
+ },
+ {
+  "t": "2026-12-30T18:51:38.865303+00:00",
+  "action": "posted",
+  "item_id": "story-20261227T1100-a7f731",
+  "detail": "\u2192 IG"
  }
 ]
