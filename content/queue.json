@@ -6834,7 +6834,8 @@
     "theme": "travel",
     "pass": 4,
     "fb_result_id": "1174015758701954",
-    "yt_result_id": "abAVkHcHPQc"
+    "yt_result_id": "abAVkHcHPQc",
+    "reach": 119.0
   },
   {
     "id": "sched-20261225T1430-304bce",
@@ -6848,7 +6849,8 @@
     "theme": "travel",
     "pass": 5,
     "fb_result_id": "30090710040553037",
-    "yt_result_id": "K5aLlIoMXws"
+    "yt_result_id": "K5aLlIoMXws",
+    "reach": 117.0
   },
   {
     "id": "sched-20261225T1700-2d235c",
@@ -6862,7 +6864,8 @@
     "theme": "travel",
     "pass": 4,
     "fb_result_id": "1792215111878140",
-    "yt_result_id": "du13Wgh4NI0"
+    "yt_result_id": "du13Wgh4NI0",
+    "reach": 108.0
   },
   {
     "id": "sched-20261225T2000-47e763",
@@ -6876,7 +6879,8 @@
     "theme": "legacy",
     "pass": 1,
     "fb_result_id": "1518670946872897",
-    "yt_result_id": "mMlxX7W23h0"
+    "yt_result_id": "mMlxX7W23h0",
+    "reach": 7.0
   },
   {
     "id": "sched-20261225T2300-3269fe",
@@ -6890,7 +6894,8 @@
     "theme": "legacy",
     "pass": 1,
     "fb_result_id": "4711784005777873",
-    "yt_result_id": "Ye2YyQEbxhI"
+    "yt_result_id": "Ye2YyQEbxhI",
+    "reach": 110.0
   },
   {
     "id": "story-20261226T1100-6db1e7",
@@ -6901,7 +6906,8 @@
     "posted_at": "2026-12-29T19:22:28.047055+00:00",
     "result_id": "18020356850987645",
     "source_public_id": "Waiting_for_Christmas_DSPyvchiAoj",
-    "theme": "generic"
+    "theme": "generic",
+    "reach": 0.0
   },
   {
     "id": "sched-20261226T1200-6db1e7",
