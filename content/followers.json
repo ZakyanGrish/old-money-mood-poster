@@ -719,5 +719,12 @@
   "followers": 344,
   "following": 42,
   "media": 461
+ },
+ {
+  "date": "2027-01-01",
+  "t": "2027-01-01T01:12:25.233027+00:00",
+  "followers": 345,
+  "following": 42,
+  "media": 461
  }
 ]
