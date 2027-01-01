@@ -6921,7 +6921,8 @@
     "theme": "generic",
     "pass": 2,
     "fb_result_id": "1932337347777069",
-    "yt_result_id": "1PElYtFjTUY"
+    "yt_result_id": "1PElYtFjTUY",
+    "reach": 110.0
   },
   {
     "id": "sched-20261226T1430-946461",
@@ -6935,7 +6936,8 @@
     "theme": "legacy",
     "pass": 1,
     "fb_result_id": "1074933492291636",
-    "yt_result_id": "zn1H_9kr3SA"
+    "yt_result_id": "zn1H_9kr3SA",
+    "reach": 125.0
   },
   {
     "id": "sched-20261226T2000-07a353",
@@ -6949,7 +6951,8 @@
     "theme": "legacy",
     "pass": 1,
     "fb_result_id": "1193224153172222",
-    "yt_result_id": "oNRj2eqwonI"
+    "yt_result_id": "oNRj2eqwonI",
+    "reach": 124.0
   },
   {
     "id": "sched-20261226T2300-d51caf",
@@ -6963,7 +6966,8 @@
     "theme": "travel",
     "pass": 5,
     "fb_result_id": "1166062429662545",
-    "yt_result_id": "L6qtahjaBFs"
+    "yt_result_id": "L6qtahjaBFs",
+    "reach": 116.0
   },
   {
     "id": "story-20261227T1100-a7f731",
@@ -6974,7 +6978,8 @@
     "posted_at": "2026-12-30T18:51:38.865303+00:00",
     "result_id": "17979878808192068",
     "source_public_id": "A_winter_spent_well_DU5gEECCEtf",
-    "theme": "travel"
+    "theme": "travel",
+    "reach": 0.0
   },
   {
     "id": "sched-20261227T1430-a7f731",
